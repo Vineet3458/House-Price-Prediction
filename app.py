@@ -1,5 +1,3 @@
-import utils.transport
-import utils.session
 import pandas as pd
 import streamlit as st
 import joblib
